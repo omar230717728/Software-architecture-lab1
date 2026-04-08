@@ -47,3 +47,4 @@ Fill in the areas marked with `// TODO` in the following order:
 ### 📦 Submission Rules
 * Perform **Commit** and **Push** operations to your own GitLab branch.
 * Create your lab report named `LAB_REPORT.md` in the project root directory.
+# Software-architecture-lab1
